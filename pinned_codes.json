@@ -1,0 +1,41 @@
+[
+  {
+    "id": "code-tasheel-20",
+    "code": "TASHEEL",
+    "titleAr": "خصم إضافي 20% ببطاقات تسهيل وبسيطة",
+    "descriptionAr": "احصل على خصم إضافي 20% بحد أقصى 175 ريال عند الدفع ببطاقات تسهيل أو بسيطة الائتمانية على الطلبات المؤهلة.",
+    "discountPercent": 20,
+    "maxDiscountSar": 175.0,
+    "minSpendSar": 100.0,
+    "bankOrTag": "بطاقات تسهيل وبسيطة",
+    "expiresLabelAr": "فعّال حالياً على عروض اليوم",
+    "isExclusive": true,
+    "applyUrl": "https://www.amazon.sa/gp/goldbox"
+  },
+  {
+    "id": "code-coupons-sa",
+    "code": "COUPON",
+    "titleAr": "كوبونات الخصم الفوري على صفحة المنتجات",
+    "descriptionAr": "فعّل مربع «تطبيق القسيمة» أسفل السعر في صفحة المنتج داخل أمازون السعودية للحصول على خصم إضافي يصل حتى 300 ريال.",
+    "discountPercent": 15,
+    "maxDiscountSar": 300.0,
+    "minSpendSar": 150.0,
+    "bankOrTag": "كوبونات أمازون المباشرة",
+    "expiresLabelAr": "متجدد يومياً",
+    "isExclusive": true,
+    "applyUrl": "https://www.amazon.sa/-/en/coupons"
+  },
+  {
+    "id": "code-prime-free",
+    "code": "PRIME",
+    "titleAr": "توفير إضافي وشحن مجاني مع أمازون برايم",
+    "descriptionAr": "عروض حصرية لأعضاء برايم وتوصيل سريع مجاني داخل السعودية بدون حد أدنى على المنتجات المؤهلة.",
+    "discountPercent": 10,
+    "maxDiscountSar": 100.0,
+    "minSpendSar": 50.0,
+    "bankOrTag": "مزايا برايم السعودية",
+    "expiresLabelAr": "مستمر لأعضاء برايم",
+    "isExclusive": false,
+    "applyUrl": "https://www.amazon.sa/-/en/prime"
+  }
+]
