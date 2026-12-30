@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:37:27+03:00",
-  "updatedAtArabic": "اليوم 12:37 مساءً",
+  "updatedAt": "2026-12-30T15:29:37+03:00",
+  "updatedAtArabic": "اليوم 3:29 مساءً",
   "nextUpdateHours": 3,
   "aiRadar": {
     "headline": "أقوى 3 لقطات الآن في أمازون السعودية",
@@ -90,7 +90,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 95.2,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0CXDXP8VR",
@@ -124,7 +124,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 151.18,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0GF9GP9B7",
@@ -158,7 +158,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 399.2,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DB185PTZ",
@@ -191,7 +191,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0BTYDLTM3",
@@ -224,7 +224,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DZ7TQQXK",
@@ -257,7 +257,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B009F72YUI",
@@ -290,7 +290,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0B6GKHRYZ",
@@ -323,7 +323,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B07R3HYDVW",
@@ -356,7 +356,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DLGCN35N",
@@ -389,7 +389,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 199.2,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DHX77C8Q",
@@ -422,7 +422,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 188.8,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0G2QQB95W",
@@ -455,7 +455,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 242.82,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B07FZSWFXS",
@@ -486,7 +486,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0FP152SJW",
@@ -519,7 +519,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 1774.0,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0FR4WWBSB",
@@ -551,7 +551,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 1574.0,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0F2B122XW",
@@ -583,7 +583,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 1074.0,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0H1YDZJQP",
@@ -614,7 +614,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 1274.0,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0B41Z34M7",
@@ -646,7 +646,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 417.99,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0GRG16V1S",
@@ -679,7 +679,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 191.99,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B08442S6YH",
@@ -710,7 +710,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     }
   ]
 }
