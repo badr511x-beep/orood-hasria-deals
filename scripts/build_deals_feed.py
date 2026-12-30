@@ -52,6 +52,8 @@ def compute_stacked_price(
     best_final: float | None = None
 
     for promo in promo_codes:
+        if promo.get("isCheckoutCode", True) is False:
+            continue
         min_spend = float(promo.get("minSpendSar") or 0.0)
         discount_pct = float(promo.get("discountPercent") or 0.0)
         max_disc = float(promo.get("maxDiscountSar") or 0.0)
@@ -128,6 +130,17 @@ def validate_feed(feed: dict[str, Any]) -> list[str]:
     else:
         errors.append("aiRadar must be an object")
 
+    promo_codes = feed.get("promoCodes")
+    if isinstance(promo_codes, list):
+        seen_promo_ids: set[str] = set()
+        for idx, promo in enumerate(promo_codes):
+            pid = promo.get("id", "") if isinstance(promo, dict) else ""
+            if pid and pid in seen_promo_ids:
+                errors.append(f"Duplicate promoCode id: {pid}")
+            seen_promo_ids.add(pid)
+    else:
+        errors.append("promoCodes must be a list")
+
     deals = feed.get("deals")
     if not isinstance(deals, list) or not deals:
         errors.append("deals must be a non-empty list")
@@ -147,7 +160,7 @@ def validate_feed(feed: dict[str, Any]) -> list[str]:
             if deal.get("tier") not in VALID_TIERS:
                 errors.append(f"deals[{idx}] invalid tier: {deal.get('tier')}")
             score = deal.get("aiScore")
-            if not isinstance(score, (int, float)) or not (0 <= score <= 100):
+            if isinstance(score, bool) or not isinstance(score, (int, float)) or not (0 <= score <= 100):
                 errors.append(f"deals[{idx}] invalid aiScore: {score}")
 
     return errors

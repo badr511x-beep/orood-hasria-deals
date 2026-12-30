@@ -25,32 +25,35 @@
       "bankOrTag": "بطاقات تسهيل وبسيطة",
       "expiresLabelAr": "فعّال حالياً على عروض اليوم",
       "isExclusive": true,
+      "isCheckoutCode": true,
       "applyUrl": "https://www.amazon.sa/gp/goldbox"
     },
     {
       "id": "code-coupons-sa",
-      "code": "COUPON",
+      "code": "",
       "titleAr": "كوبونات الخصم الفوري على صفحة المنتجات",
-      "descriptionAr": "فعّل مربع «تطبيق القسيمة» أسفل السعر في صفحة المنتج داخل أمازون السعودية للحصول على خصم فوري يصل حتى 300 ريال.",
+      "descriptionAr": "فعّل مربع «تطبيق القسيمة» أسفل السعر مباشرة في صفحة المنتج داخل أمازون السعودية للحصول على خصم إضافي يصل حتى 300 ريال (بدون إدخال كود).",
       "discountPercent": 15,
       "maxDiscountSar": 300.0,
-      "minSpendSar": 150.0,
-      "bankOrTag": "كوبونات أمازون المباشرة",
+      "minSpendSar": 0.0,
+      "bankOrTag": "قسائم أمازون المباشرة",
       "expiresLabelAr": "متجدد يومياً",
       "isExclusive": true,
+      "isCheckoutCode": false,
       "applyUrl": "https://www.amazon.sa/-/en/coupons"
     },
     {
       "id": "code-prime-free",
-      "code": "PRIME",
-      "titleAr": "توفير إضافي وشحن مجاني مع أمازون برايم",
-      "descriptionAr": "خصومات إضافية حصرية لأعضاء برايم وتوصيل سريع مجاني داخل السعودية بدون حد أدنى.",
-      "discountPercent": 10,
-      "maxDiscountSar": 100.0,
-      "minSpendSar": 50.0,
+      "code": "",
+      "titleAr": "عروض وشحن مجاني لأعضاء أمازون برايم",
+      "descriptionAr": "توصيل سريع مجاني داخل السعودية بدون حد أدنى مع خصومات حصرية تلقائية لأعضاء أمازون برايم.",
+      "discountPercent": 0,
+      "maxDiscountSar": 0.0,
+      "minSpendSar": 0.0,
       "bankOrTag": "مزايا برايم السعودية",
       "expiresLabelAr": "مستمر لأعضاء برايم",
       "isExclusive": false,
+      "isCheckoutCode": false,
       "applyUrl": "https://www.amazon.sa/-/en/prime"
     }
   ],
@@ -87,7 +90,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 95.2,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0CXDXP8VR",
@@ -121,7 +124,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 151.18,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0GF9GP9B7",
@@ -155,7 +158,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 399.2,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DB185PTZ",
@@ -186,9 +189,9 @@
         "رحلات",
         "مقاوم للماء"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 80.1,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0BTYDLTM3",
@@ -219,9 +222,9 @@
         "رياضة",
         "earbuds"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 53.05,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DZ7TQQXK",
@@ -252,9 +255,9 @@
         "مريح",
         "crocs"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 69.93,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     },
     {
       "asin": "B009F72YUI",
@@ -287,7 +290,7 @@
       ],
       "applicableCode": null,
       "estimatedPriceAfterCodeSar": null,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0B6GKHRYZ",
@@ -318,9 +321,9 @@
         "ring",
         "اطفال"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 71.1,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     },
     {
       "asin": "B07R3HYDVW",
@@ -351,9 +354,9 @@
         "رياضة",
         "قهوة"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 89.99,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DLGCN35N",
@@ -386,7 +389,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 199.2,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0DHX77C8Q",
@@ -419,7 +422,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 188.8,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0G2QQB95W",
@@ -452,7 +455,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 242.82,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B07FZSWFXS",
@@ -481,9 +484,9 @@
         "ازياء",
         "جاك اند جونز"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 56.8,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0FP152SJW",
@@ -514,9 +517,9 @@
         "280hz",
         "2k"
       ],
-      "applicableCode": "COUPON",
-      "estimatedPriceAfterCodeSar": 1656.65,
-      "isHistoricalLow": false
+      "applicableCode": "TASHEEL",
+      "estimatedPriceAfterCodeSar": 1774.0,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0FR4WWBSB",
@@ -546,9 +549,9 @@
         "2k",
         "280hz"
       ],
-      "applicableCode": "COUPON",
-      "estimatedPriceAfterCodeSar": 1486.65,
-      "isHistoricalLow": false
+      "applicableCode": "TASHEEL",
+      "estimatedPriceAfterCodeSar": 1574.0,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0F2B122XW",
@@ -578,9 +581,9 @@
         "مايك",
         "صوتيات"
       ],
-      "applicableCode": "COUPON",
-      "estimatedPriceAfterCodeSar": 1061.65,
-      "isHistoricalLow": false
+      "applicableCode": "TASHEEL",
+      "estimatedPriceAfterCodeSar": 1074.0,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0H1YDZJQP",
@@ -609,9 +612,9 @@
         "فخمة",
         "صوتيات"
       ],
-      "applicableCode": "COUPON",
-      "estimatedPriceAfterCodeSar": 1231.65,
-      "isHistoricalLow": false
+      "applicableCode": "TASHEEL",
+      "estimatedPriceAfterCodeSar": 1274.0,
+      "isHistoricalLow": true
     },
     {
       "asin": "B0B41Z34M7",
@@ -643,7 +646,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 417.99,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B0GRG16V1S",
@@ -676,7 +679,7 @@
       ],
       "applicableCode": "TASHEEL",
       "estimatedPriceAfterCodeSar": 191.99,
-      "isHistoricalLow": false
+      "isHistoricalLow": true
     },
     {
       "asin": "B08442S6YH",
@@ -705,9 +708,9 @@
         "حلويات",
         "منزل"
       ],
-      "applicableCode": "PRIME",
-      "estimatedPriceAfterCodeSar": 56.66,
-      "isHistoricalLow": false
+      "applicableCode": null,
+      "estimatedPriceAfterCodeSar": null,
+      "isHistoricalLow": true
     }
   ]
 }

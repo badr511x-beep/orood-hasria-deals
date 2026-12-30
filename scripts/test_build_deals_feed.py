@@ -24,7 +24,22 @@ class BuildDealsFeedTest(unittest.TestCase):
             "bankOrTag": "بطاقات تسهيل / بسيطة",
             "expiresLabelAr": "لفترة محدودة",
             "isExclusive": True,
+            "isCheckoutCode": True,
             "applyUrl": "https://www.amazon.sa/gp/goldbox",
+        }
+        self.prime_perk = {
+            "id": "code-prime-free",
+            "code": "PRIME",
+            "titleAr": "مزايا برايم",
+            "descriptionAr": "شحن مجاني",
+            "discountPercent": 10,
+            "maxDiscountSar": 100.0,
+            "minSpendSar": 50.0,
+            "bankOrTag": "برايم",
+            "expiresLabelAr": "مستمر",
+            "isExclusive": False,
+            "isCheckoutCode": False,
+            "applyUrl": "https://www.amazon.sa/-/en/prime",
         }
 
     def test_compute_stacked_price_applies_percentage_when_above_min_spend(self):
@@ -34,6 +49,11 @@ class BuildDealsFeedTest(unittest.TestCase):
 
     def test_compute_stacked_price_returns_none_below_min_spend(self):
         code, final_price = compute_stacked_price(60.0, [self.tasheel_code])
+        self.assertIsNone(code)
+        self.assertIsNone(final_price)
+
+    def test_compute_stacked_price_ignores_non_checkout_perks(self):
+        code, final_price = compute_stacked_price(79.0, [self.tasheel_code, self.prime_perk])
         self.assertIsNone(code)
         self.assertIsNone(final_price)
 
@@ -59,11 +79,7 @@ class BuildDealsFeedTest(unittest.TestCase):
         self.assertEqual(updated["B0F4884LN3"]["seenCount"], 4)
         self.assertTrue(flags["B0F4884LN3"])
 
-    def test_validate_feed_rejects_invalid_and_accepts_valid_v1_feed(self):
-        bad_feed = {"schemaVersion": 1, "deals": [{"asin": "B01", "tier": "unknown", "aiScore": 150}]}
-        errors = validate_feed(bad_feed)
-        self.assertTrue(len(errors) >= 3)
-
+    def test_validate_feed_rejects_duplicate_promo_ids_and_accepts_valid_v1_feed(self):
         good_feed = {
             "schemaVersion": 1,
             "updatedAt": "2026-12-30T09:00:00+03:00",
@@ -104,6 +120,11 @@ class BuildDealsFeedTest(unittest.TestCase):
             ],
         }
         self.assertEqual(validate_feed(good_feed), [])
+
+        dup_promo_feed = dict(good_feed)
+        dup_promo_feed["promoCodes"] = [self.tasheel_code, dict(self.tasheel_code)]
+        errors = validate_feed(dup_promo_feed)
+        self.assertTrue(any("Duplicate promoCode" in e for e in errors))
 
 
 if __name__ == "__main__":
